@@ -1,0 +1,6 @@
+{
+  "name": "DEADHOLD",
+  "description": "Atmospheric 2D top-down zombie survival shooter with dynamic flashlight lighting, procedural Web Audio SFX, escalating waves, and an armory upgrade shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
